@@ -1,2 +1,2 @@
-playwright==1.65.2
+playwright==1.66.1
 numpy==2.5.5
